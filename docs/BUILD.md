@@ -6,9 +6,9 @@
 
 ### Parts
 
-All parts in one Amazon list: **[Parts list](YOUR_AMAZON_LIST_LINK)**
+All parts in one Amazon list: **[Parts list](https://www.amazon.com.au/shop/tipandtale/list/16CTN5788RZ2J?ref_=aipsflist&tag=vidella06-22)**
 
-ESP32 DevKit V1 (38-pin) · MAX30102 pulse sensor · 0.96" OLED SSD1306 I²C 128×64 · small breadboard · jumper wires (M-M and M-F) · USB data cable
+ESP32 DevKit V1 (30-pin) · MAX30102 pulse sensor · 0.96" OLED SSD1306 I²C 128×64 · small breadboard · jumper wires (M-F) · USB data cable
 
 > *Disclosure: as an Amazon Associate I may earn from qualifying purchases, at no extra cost to you.*
 
